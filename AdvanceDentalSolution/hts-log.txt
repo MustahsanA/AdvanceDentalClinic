@@ -1,0 +1,20 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 26 Apr 2026 01:42:40 at https://advanceddentalsolutions.co.in/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://advanceddentalsolutions.co.in/ -O1 "D:\Code\AdvanceDentalSolutions\AdvanceDentalSolution" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+01:48:51	Error: 	"Not Found" (404) at link https://advanceddentalsolutions.co.in/cingcl-orthodontics.aspx (from https://advanceddentalsolutions.co.in/)
+01:48:51	Error: 	"Not Found" (404) at link https://advanceddentalsolutions.co.in/invasive-aligners.aspx (from https://advanceddentalsolutions.co.in/)
+01:49:08	Error: 	"Not Found" (404) at link https://orionthemes.net/dentalia/demo-1/wp-content/uploads/2017/05/dental-icons-transparency.png (from https://advanceddentalsolutions.co.in/wp-content/plugins/box.css)
+01:49:08	Error: 	"Not Found" (404) at link https://advanceddentalsolutions.co.in/wp-content/plugins/wp-content/uploads/2017/05/dental-team.jpg (from https://advanceddentalsolutions.co.in/wp-content/plugins/box.css)
+01:49:08	Error: 	"Not Found" (404) at link https://advanceddentalsolutions.co.in/All_on_four_implant.aspx (from https://advanceddentalsolutions.co.in/single-tooth-implant.aspx)
+01:49:08	Error: 	"Not Found" (404) at link https://advanceddentalsolutions.co.in/All-on_six-implant.aspx (from https://advanceddentalsolutions.co.in/all-on-four-implant.aspx)
+01:49:08	Error: 	"Not Found" (404) at link https://advanceddentalsolutions.co.in/Single_tooth_implant.aspx (from https://advanceddentalsolutions.co.in/all-on-six-implant.aspx)
+01:49:09	Error: 	"Not Found" (404) at link https://advanceddentalsolutions.co.in/javascript.void(0) (from https://advanceddentalsolutions.co.in/metal-braces.aspx)
+01:49:10	Error: 	"Not Found" (404) at link https://orionthemes.net/dentalia/demo-1/wp-content/uploads/2016/10/dentalia-demo-smiles-1-1140x640.jpg (from https://advanceddentalsolutions.co.in/general-treatments.aspx)
+
+HTTrack Website Copier/3.49-2 mirror complete in 6 minutes 48 seconds : 272 links scanned, 262 files written (45111473 bytes overall) [45176463 bytes received at 110726 bytes/sec], 58466 bytes transferred using HTTP compression in 2 files, ratio 22%
+(9 errors, 0 warnings, 0 messages)

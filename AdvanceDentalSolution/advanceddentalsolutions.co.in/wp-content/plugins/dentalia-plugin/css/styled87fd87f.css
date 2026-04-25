@@ -1,0 +1,9 @@
+/* video widget fix */
+body .so-widget-orion_responsive_video_w  {
+	display: block;
+}
+
+/* IE problems*/
+/*body .so-widget-orion_responsive_video_w > .swipebox-video {
+	display: inline-block;
+}*/
