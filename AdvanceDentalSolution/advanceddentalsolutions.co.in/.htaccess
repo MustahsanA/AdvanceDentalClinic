@@ -1,0 +1,29 @@
+# Redirect consolidation for duplicate files
+# All redirects use 301 (permanent redirect) for SEO preservation
+
+# All-on-four-implant consolidation
+RedirectMatch 301 ^/All-on-four-implant-2\.html$ /all-on-four-implant.html
+RedirectMatch 301 ^/All_on_four_implant\.html$ /all-on-four-implant.html
+
+# All-on-six-implant consolidation
+RedirectMatch 301 ^/All-on-six-implant-2\.html$ /all-on-six-implant.html
+RedirectMatch 301 ^/All-on_six-implant\.html$ /all-on-six-implant.html
+RedirectMatch 301 ^/All_on_six_implant\.html$ /all-on-six-implant.html
+
+# Single-tooth-implant consolidation
+RedirectMatch 301 ^/Single-tooth-implant-2\.html$ /single-tooth-implant.html
+RedirectMatch 301 ^/Single_tooth_implant\.html$ /single-tooth-implant.html
+RedirectMatch 301 ^/single-tooth-replacement-with-implant\.html$ /single-tooth-implant.html
+
+# Ceramic-braces consolidation
+RedirectMatch 301 ^/Ceramic-Braces-2\.html$ /ceramic-braces.html
+RedirectMatch 301 ^/Ceramic_Braces\.html$ /ceramic-braces.html
+
+# Metal-braces consolidation
+RedirectMatch 301 ^/Metal_braces\.html$ /metal-braces.html
+
+# Cingcl-orthodontics consolidation
+RedirectMatch 301 ^/Cingcl_Orthodontics\.html$ /cingcl-orthodontics.html
+
+# Invasive-aligners consolidation
+RedirectMatch 301 ^/Invasive_Aligners\.html$ /invasive-aligners.html
